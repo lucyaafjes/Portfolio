@@ -55,7 +55,8 @@ uitdrukkelijk om gevraagd wordt.
 ## Hoe Lucy het wil
 
 - **Kort en gericht.** Antwoorden, plannen en documenten zo beknopt mogelijk:
-  de kern, de stappen, klaar. Geen lange uitleg, geen lijsten van 15 vragen.
+  de kern, de stappen, klaar. Geen lange uitleg. Vragen stel je vóór het
+  werk in de chat, niet achteraf als lijst onderaan een document.
 - **Eerst zelf kijken, dan pas plannen.** Is er iets nodig om de echte situatie
   te zien (inloggen, een bestand, toegang), vraag Lucy dat eerst te doen of
   te regelen. Pas daarna het plan maken, op basis van wat er echt is.
@@ -63,7 +64,9 @@ uitdrukkelijk om gevraagd wordt.
 
 ## Werkwijze van de hoofd-agent
 
-1. Lees de opdracht, stel bij twijfel één of twee vragen, maak dan een kort plan.
+1. Lees de opdracht. Is er iets onduidelijk, stel dan **vooraf alle vragen die
+   nodig zijn** om gericht te werken (kort, concreet, liefst met keuzes), en
+   begin pas daarna. Maak dan een kort plan.
 2. Geef deeltaken aan de sub-agents (meerdere tegelijk als ze los van elkaar kunnen):
    - `research` — referenties, trends, doelgroep, regelgeving
    - `copy` — projectteksten, captions, over-mij, nieuwsbrief, SEO
