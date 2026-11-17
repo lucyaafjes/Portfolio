@@ -52,6 +52,15 @@ vormgeving doet een stap terug.**
 Pas `script.js` en `projecten/project.html` niet aan, tenzij daar
 uitdrukkelijk om gevraagd wordt.
 
+## Hoe Lucy het wil
+
+- **Kort en gericht.** Antwoorden, plannen en documenten zo beknopt mogelijk:
+  de kern, de stappen, klaar. Geen lange uitleg, geen lijsten van 15 vragen.
+- **Eerst zelf kijken, dan pas plannen.** Is er iets nodig om de echte situatie
+  te zien (inloggen, een bestand, toegang), vraag Lucy dat eerst te doen of
+  te regelen. Pas daarna het plan maken, op basis van wat er echt is.
+  Wachtwoorden typt Lucy altijd zelf.
+
 ## Werkwijze van de hoofd-agent
 
 1. Lees de opdracht, stel bij twijfel één of twee vragen, maak dan een kort plan.
